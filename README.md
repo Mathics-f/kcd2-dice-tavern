@@ -7,7 +7,7 @@
 
 > 👉 **第一次来？** 看 [TUTORIAL.md](TUTORIAL.md)：从零跑起来 → 接进自己的 QQ 机器人 → 挂到公网，一步步写好了。
 
-![规则](https://img.shields.io/badge/rules-Farkle%2FKCD2-amber) ![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![规则](https://img.shields.io/badge/rules-Farkle%2FKCD2-amber) ![python](https://img.shields.io/badge/python-3.9%2B-blue) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## 目录
 
@@ -158,3 +158,7 @@ python -m unittest discover -s tests -v
 - `secrets.json`、`config_local.py`、`ev_cache.json`、`__pycache__/` 都在 `.gitignore` 里
 - 认人用的主人 QQ/IP 只从配置读，没有硬编码
 - 想公开部署：`server.py --host 0.0.0.0 --port 8790` 或挂在 nginx 后面（记得 `DICE_BEHIND_PROXY=1` 并透传 `X-Forwarded-For`）
+
+## 许可
+
+本项目采用 **MITNC-1.0**（MIT + NO CLAUDE，源码可用协议，排除 Anthropic, PBC 及关联方），详见 [`LICENSE`](LICENSE)。
